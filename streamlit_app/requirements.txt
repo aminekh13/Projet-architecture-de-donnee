@@ -1,0 +1,7 @@
+streamlit==1.31.0
+pandas==2.2.0
+plotly==5.18.0
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.27
+wordcloud==1.9.3
+matplotlib==3.8.2
